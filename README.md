@@ -147,9 +147,6 @@ HR-Analytics-Employee-Attrition/
 ├── Dashboard/
 │   └── HR_Analytics_Dashboard.xlsx
 │
-├── images/
-│   └── hr-analytics-dashboard.png
-│
 └── README.md
 ```
 
