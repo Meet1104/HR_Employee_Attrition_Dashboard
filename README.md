@@ -138,6 +138,9 @@ HR-Analytics-Employee-Attrition/
 ├── Dataset/
 │   └── WA_Fn-UseC_-HR-Employee-Attrition.csv
 │
+├── Python/
+│   └── HR_Analytics.ipynb
+│
 ├── Cleaned_Data/
 │   └── HR_Employee_Attrition_Cleaned.csv
 │
