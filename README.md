@@ -127,9 +127,7 @@ PivotTables were created to analyze:
 
 ## 🖼️ Dashboard Preview
 
-<!-- Add your dashboard screenshot here -->
-
-![HR Analytics Dashboard](images/hr-analytics-dashboard.png)
+<img width="403" height="272" alt="image" src="https://github.com/user-attachments/assets/645bfdf6-02b2-4115-9f70-6ecba04917e0" />
 
 ## 📁 Project Structure
 
