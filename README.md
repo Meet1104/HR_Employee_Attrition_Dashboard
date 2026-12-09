@@ -127,7 +127,7 @@ PivotTables were created to analyze:
 
 ## 🖼️ Dashboard Preview
 
-<img width="403" height="272" alt="image" src="https://github.com/user-attachments/assets/645bfdf6-02b2-4115-9f70-6ecba04917e0" />
+<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/645bfdf6-02b2-4115-9f70-6ecba04917e0" />
 
 ## 📁 Project Structure
 
